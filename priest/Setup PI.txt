@@ -1,0 +1,10 @@
+Elle se compose en 2 macros, il suffira de target la personne que vous voulez pi et cliquer sur la 1ère macro pour modifier automatique la 2ème
+
+La première : 
+
+/run local n=UnitName("target")or"player" local s=C_Spell.GetSpellName(10060) if not InCombatLockdown()then EditMacro(GetMacroIndexByName("PI"),nil,nil,"#showtooltip "..s.."\n/cast [@mouseover,help,nodead][@"..n..",exists,nodead][] "..s)print("PI:"..n)end
+
+la deuxième, qu'il faudra obligatoirement nommer PI : 
+
+#showtooltip Power Infusion
+/cast [@mouseover,help,nodead][@Crystelmalt,exists,nodead][] Power Infusion
